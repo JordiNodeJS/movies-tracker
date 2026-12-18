@@ -39,7 +39,7 @@ async function MovieContent({
       <div className="fixed inset-0 -z-10 h-screen w-full">
         {movie.backdrop_path ? (
           <Image
-            src={`https://image.tmdb.org/t/p/original${movie.backdrop_path}`}
+            src={`https://image.tmdb.org/t/p/w1280${movie.backdrop_path}`}
             alt={movie.title}
             fill
             className="object-cover opacity-20 blur-[1px] brightness-50"
@@ -69,7 +69,7 @@ async function MovieContent({
               <div className="relative aspect-[2/3] overflow-hidden border-2 border-ui-border/30 shadow-[0_0_30px_var(--ui-glow)] transform transition-transform duration-700 group-hover:scale-[1.02] group-hover:border-ui-accent-primary group-hover:shadow-[0_0_50px_var(--ui-glow)]">
                 {movie.poster_path ? (
                   <Image
-                    src={`https://image.tmdb.org/t/p/w780${movie.poster_path}`}
+                    src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`}
                     alt={movie.title}
                     fill
                     className="object-cover group-hover:brightness-110"

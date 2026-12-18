@@ -28,6 +28,9 @@ const nextConfig: NextConfig = {
     },
   },
   images: {
+    // Sin optimización: TMDB ya sirve cada imagen a tamaño (w500, w1280)
+    // y optimizarla otra vez en Vercel quemaba transformaciones.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",

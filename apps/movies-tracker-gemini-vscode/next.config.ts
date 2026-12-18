@@ -10,6 +10,8 @@ const nextConfig: NextConfig = {
     root: path.resolve(__dirname, "../../"),
   },
   images: {
+    // Sin optimización: TMDB ya sirve cada imagen a tamaño.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",

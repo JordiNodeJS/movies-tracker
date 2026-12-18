@@ -60,7 +60,7 @@ async function HeroSection({ locale }: { locale: string }) {
       <div className="absolute inset-0 overflow-hidden">
         {featured.backdrop_path ? (
           <Image
-            src={`https://image.tmdb.org/t/p/original${featured.backdrop_path}`}
+            src={`https://image.tmdb.org/t/p/w1280${featured.backdrop_path}`}
             alt={featured.title}
             fill
             className="object-cover scale-105 animate-pulse-slow brightness-50"
